@@ -2,6 +2,7 @@ plugins {
 	id 'java'
 	id 'org.springframework.boot' version '3.1.4'
 	id 'io.spring.dependency-management' version '1.1.3'
+	id 'eclipse' // <-- 1. Add this line
 }
 
 group = 'example'
@@ -9,6 +10,13 @@ version = '0.0.1-SNAPSHOT'
 
 java {
 	sourceCompatibility = '17'
+}
+
+// <-- 2. Add this block anywhere at the top level of build.gradle
+eclipse {
+    project {
+        name = 'Project-3'
+    }
 }
 
 repositories {
